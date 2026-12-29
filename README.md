@@ -1,16 +1,17 @@
-## Hi there 👋
+# Good evening, I'm IvorySummit15
 
-<!--
-**IvorySummit15/IvorySummit15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance developer · Python & SQL
 
-Here are some ideas to get you started:
+> Hi all! Working on open source • iOS developer • Perl • photography 🎨 🌙
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently building a parser for an obscure format
+- ⚡ Enjoys fountain pens and dogs
+- 💬 Ask me about distributed systems
+- 🔨 Building a side project that keeps growing
+- 📚 Learning JavaScript and Swift
+- Linux
+- web performance
+- Loves cooking and sci-fi movies
+- Usually outside when the weather cooperates
+
+_Feel free to reach out if something here resonates._
